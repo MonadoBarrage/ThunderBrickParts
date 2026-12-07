@@ -1,0 +1,7 @@
+module ThunderBrick
+export 1.0
+typeinfo appThunderBrick.qmltypes
+prefer :/qt/qml/ThunderBrick/
+Main 1.0 Main.qml
+depends QtQuick
+

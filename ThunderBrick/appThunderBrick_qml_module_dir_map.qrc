@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/ThunderBrick">/home/january/Coding/ThunderBrick/ThunderBrick</file>
+
+  </qresource>
+</RCC>
