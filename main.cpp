@@ -16,12 +16,12 @@
 
 //     return app.exec();
 // }
+#include "database.hpp"
 #include <QGuiApplication>
 #include <QtSql/QSqlDatabase>
 #include <QQmlApplicationEngine>
 #include <QElapsedTimer>
 #include <cstdlib>
-#include <database.hpp>
 #include <qcoreapplication.h>
 #include <qdatetime.h>
 #include <qdebug.h>

@@ -10,7 +10,6 @@
 #include <qhashfunctions.h>
 #include <qlogging.h>
 #include <QFile>
-#include <qsqldatabase.h>
 #include "rapidcsv.h"
 
 

@@ -40,10 +40,4 @@ install(TARGETS appThunderBrick
     BUNDLE DESTINATION .
     LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
     RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
-)
-
-# add_custom_command(
-#     TARGET *.cpp
-#     COMMAND clang-format -i *.cpp
-
-# )  
+) 
